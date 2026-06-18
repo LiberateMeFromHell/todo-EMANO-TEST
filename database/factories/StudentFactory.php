@@ -18,7 +18,13 @@ class StudentFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'lastname' => fake()->lastName(),
+            'firstname' => fake()->firstName(),
+            'middlename' => fake()->optional()->firstName(),
+            'address' => fake()->address(),
+            'course' => fake()->randomElement(['BSIT', 'BSCS', 'BSIS']),
+            'year_level' => fake()->randomElement(['1st', '2nd', '3rd', '4th']),
+            'status' => fake()->randomElement([1,0]),
         ];
     }
 }

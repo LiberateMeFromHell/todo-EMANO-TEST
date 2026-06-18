@@ -8,3 +8,9 @@ Route::get('/', function () {
 });
 
 Route::resource('todos', TodoController::class);
+
+//students routes
+Route::get('students/', [StudentController::class, 'index']);
+//find by id
+Route::get('students/{id}', [StudentController::class, 'show']);
+
