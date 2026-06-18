@@ -1,4 +1,5 @@
 <?php
+ob_start();
 // Force PHP to hide inline startup warnings that break headers
 error_reporting(E_ALL & ~E_DEPRECATED & ~E_NOTICE);
 ini_set('display_errors', '0'); 
