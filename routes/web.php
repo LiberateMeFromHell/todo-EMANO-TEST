@@ -8,6 +8,15 @@ Route::get('/', function () {
     return redirect()->route('todos.index');
 });
 
+Route::get('/admin', function () {
+    return view('admin.index');
+});
+
+Route::get('/admin/students', function () {
+    return view('admin.students');
+});
+
+
 Route::resource('todos', TodoController::class);
 
 //students routes
