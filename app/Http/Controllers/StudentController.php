@@ -31,7 +31,7 @@ class StudentController extends Controller
         // Get 10 records using limit
         $students = Student::orderBy('last_name', 'asc')->limit(10)->get();
 
-        return view('students.index', compact('students'));
+        return view('admin.students', compact('students'));
     }
 
     public function show($id) {
